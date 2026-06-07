@@ -10,7 +10,9 @@ venv/
 dist/
 build/
 .eggs/
-
+*.pth
+*.safetensors
+*.pt
 .ipynb_checkpoints/
 *.ipynb_metadata/
 
